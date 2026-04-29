@@ -40,10 +40,14 @@ React Native + Expo ile geliştirilmiş araç durum takip uygulaması.
 ### Adımlar
 
 ```bash
-# Bağımlılıkları kur
+# 1. Repoyu klonla
+git clone https://github.com/burakbozz/arac-takip-durum-ekrani.git
+cd arac-takip-durum-ekrani
+
+# 2. Bağımlılıkları kur (node_modules repoda yok, bu adım zorunlu)
 npm install
 
-# Expo geliştirme sunucusunu başlat
+# 3. Expo geliştirme sunucusunu başlat
 npx expo start --clear
 ```
 
